@@ -1,0 +1,75 @@
+{
+  "notebook": "/Users/a1/Documents/课程学习/数据采集与处理/实验四/lab04/实验核对.ipynb",
+  "images": [
+    {
+      "image": "/Users/a1/Documents/课程学习/数据采集与处理/实验四/lab04/images/01-environment.png",
+      "width": 1021,
+      "height": 830,
+      "source": "JupyterLab",
+      "label": "实验核对.ipynb  ·  单元 p1-environment  ·  实验环境与文件位置"
+    },
+    {
+      "image": "/Users/a1/Documents/课程学习/数据采集与处理/实验四/lab04/images/02-analysis.png",
+      "width": 1021,
+      "height": 990,
+      "source": "JupyterLab",
+      "label": "实验核对.ipynb  ·  单元 p1-analysis  ·  示例网页结构分析"
+    },
+    {
+      "image": "/Users/a1/Documents/课程学习/数据采集与处理/实验四/lab04/images/03-item.png",
+      "width": 1021,
+      "height": 981,
+      "source": "JupyterLab",
+      "label": "实验核对.ipynb  ·  单元 p2-item  ·  Item 字段定义"
+    },
+    {
+      "image": "/Users/a1/Documents/课程学习/数据采集与处理/实验四/lab04/images/04-csv.png",
+      "width": 1021,
+      "height": 989,
+      "source": "JupyterLab",
+      "label": "实验核对.ipynb  ·  单元 p2-csv  ·  CSV 文件核对"
+    },
+    {
+      "image": "/Users/a1/Documents/课程学习/数据采集与处理/实验四/lab04/images/05-request.png",
+      "width": 1021,
+      "height": 1117,
+      "source": "JupyterLab",
+      "label": "实验核对.ipynb  ·  单元 p3-request  ·  详情请求与正文解析"
+    },
+    {
+      "image": "/Users/a1/Documents/课程学习/数据采集与处理/实验四/lab04/images/06-json.png",
+      "width": 1021,
+      "height": 984,
+      "source": "JupyterLab",
+      "label": "实验核对.ipynb  ·  单元 p3-json  ·  JSON 结构解析"
+    },
+    {
+      "image": "/Users/a1/Documents/课程学习/数据采集与处理/实验四/lab04/images/07-samples.png",
+      "width": 1021,
+      "height": 967,
+      "source": "JupyterLab",
+      "label": "实验核对.ipynb  ·  单元 p3-samples  ·  诗词样本核对"
+    },
+    {
+      "image": "/Users/a1/Documents/课程学习/数据采集与处理/实验四/lab04/images/08-db-prepare.png",
+      "width": 1021,
+      "height": 1217,
+      "source": "JupyterLab",
+      "label": "实验核对.ipynb  ·  单元 p4-prepare  ·  数据库准备"
+    },
+    {
+      "image": "/Users/a1/Documents/课程学习/数据采集与处理/实验四/lab04/images/09-pipeline.png",
+      "width": 1021,
+      "height": 1422,
+      "source": "JupyterLab",
+      "label": "实验核对.ipynb  ·  单元 p4-pipeline  ·  Pipeline 写入实现"
+    },
+    {
+      "image": "/Users/a1/Documents/课程学习/数据采集与处理/实验四/lab04/images/10-db-verify.png",
+      "width": 1021,
+      "height": 1028,
+      "source": "JupyterLab",
+      "label": "实验核对.ipynb  ·  单元 p4-verify  ·  数据库查询核对"
+    }
+  ]
+}

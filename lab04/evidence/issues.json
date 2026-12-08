@@ -1,0 +1,14 @@
+[
+  {
+    "issue": "直接urllib网页核对返回HTTP403（1010）",
+    "handling": "停止此读取方式；回读本轮正常HTTP客户端成功取得的源码归档，Scrapy实际采集未受影响。"
+  },
+  {
+    "issue": "本机无课程数据库和student账号",
+    "handling": "创建smartpark_lab及新student账号，仅授权该库；不删除或重置旧库账号。"
+  },
+  {
+    "issue": "br计数初稿包含推荐诗词",
+    "handling": "限定第一个contson，重新执行文件核对，不重新入库。"
+  }
+]

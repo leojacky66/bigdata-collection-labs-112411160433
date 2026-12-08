@@ -1,0 +1,30 @@
+{
+  "list": {
+    "status": 200,
+    "url": "http://www.bspider.top/gushiwen/ts/",
+    "captured_at": "2026-12-08T13:14:03.883768+08:00",
+    "sha256": "ae01821ee135ba3e4127fd69c6a9a84d554a270d357d3a161c00c6be2b5701f8",
+    "method": "curl HTTP source archive for current-run verification"
+  },
+  "行宫": {
+    "status": 200,
+    "url": "http://www.bspider.top/gushiwen/ts/shiwenv_45c396367f59",
+    "captured_at": "2026-12-08T13:14:06.143811+08:00",
+    "sha256": "86356b4a8fb2d10d0d7224d96c7725dc0006d20c6ba769b9e7842bd430ad4679",
+    "method": "curl HTTP source archive for current-run verification"
+  },
+  "杂诗": {
+    "status": 200,
+    "url": "http://www.bspider.top/gushiwen/ts/shiwenv_8d889937d1fe",
+    "captured_at": "2026-12-08T13:14:08.067485+08:00",
+    "sha256": "96afe3809e2da3d01d8a61e96a07f16175d2ddee8d0ed9b9e38837de846f9884",
+    "method": "curl HTTP source archive for current-run verification"
+  },
+  "哥舒歌": {
+    "status": 200,
+    "url": "http://www.bspider.top/gushiwen/ts/shiwenv_94eb5d41fec6",
+    "captured_at": "2026-12-08T13:14:09.951227+08:00",
+    "sha256": "4c8d7ea3b2876c4f4be682e763e8590ed4c22905756e4ead40e91e974951176c",
+    "method": "curl HTTP source archive for current-run verification"
+  }
+}

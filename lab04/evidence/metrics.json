@@ -1,0 +1,84 @@
+{
+  "python": "3.12.15",
+  "scrapy": "2.20.0",
+  "run_date": "2026-12-08",
+  "list_status": 200,
+  "list_url": "http://www.bspider.top/gushiwen/ts/",
+  "list_nodes": 10,
+  "csv_count": 10,
+  "csv_missing": {
+    "name": 0,
+    "author": 0
+  },
+  "list_checks": [
+    {
+      "position": 1,
+      "name": "行宫",
+      "author": "元稹",
+      "matches": true
+    },
+    {
+      "position": 5,
+      "name": "杂诗",
+      "author": "王维",
+      "matches": true
+    },
+    {
+      "position": 10,
+      "name": "哥舒歌",
+      "author": "西鄙人",
+      "matches": true
+    }
+  ],
+  "json_count": 10,
+  "json_missing": {
+    "name": 0,
+    "author": 0,
+    "content": 0
+  },
+  "detail_checks": [
+    {
+      "name": "行宫",
+      "matches": true,
+      "br_count": 1,
+      "url": "http://www.bspider.top/gushiwen/ts/shiwenv_45c396367f59"
+    },
+    {
+      "name": "杂诗",
+      "matches": true,
+      "br_count": 1,
+      "url": "http://www.bspider.top/gushiwen/ts/shiwenv_8d889937d1fe"
+    },
+    {
+      "name": "哥舒歌",
+      "matches": true,
+      "br_count": 1,
+      "url": "http://www.bspider.top/gushiwen/ts/shiwenv_94eb5d41fec6"
+    }
+  ],
+  "mysql_version": "8.4.11",
+  "before_count": 0,
+  "after_count": 10,
+  "inserted_count": 10,
+  "mysql_json_count": 10,
+  "fields_match": true,
+  "logs": {
+    "1": {
+      "errors": 0,
+      "deprecation_warnings": 0
+    },
+    "2": {
+      "errors": 0,
+      "deprecation_warnings": 0
+    },
+    "3": {
+      "errors": 0,
+      "deprecation_warnings": 0
+    },
+    "4": {
+      "errors": 0,
+      "deprecation_warnings": 0
+    }
+  },
+  "completed": true
+}

@@ -1,0 +1,7 @@
+Scrapy==2.20.0
+PyMySQL==1.2.4
+pandas==3.1.1
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.4.0
+jupyterlab==4.6.4
