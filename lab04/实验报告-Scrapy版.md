@@ -279,6 +279,10 @@ python -m scrapy crawl tangshi -O data/tangshi_mysql.json -s FEED_EXPORT_FIELDS=
 - [x] 截图与四阶段对应，解释了关键代码。
 - [x] 保留已有数据库数据，没有清表凑数量。
 - [x] 密码与认证信息已遮挡，未混入教师答案和无关文件。
-- [ ] 上传到原GitHub作业仓库，并向学习通提交原仓库链接。
+- [x] 上传到原GitHub作业仓库。
+- [ ] 向学习通提交原仓库链接。
 
-未完成项及原因：四阶段采集、数据核对、10张真实截图及公开副本隐私检查均已完成。原GitHub仓库上传和学习通提交尚未完成，平台提交项保留未勾选；不能把本地完成等同于平台已提交。
+未完成项及原因：四阶段代码、采集数据、MySQL核对、报告和10张真实截图均已完成，并已上传原GitHub仓库的 `lab04` 目录。学习通平台提交尚未执行；请在本次作业处提交下方原仓库链接，不能把GitHub上传等同于学习通已交作业。
+
+- [GitHub实验四报告](https://github.com/leojacky66/bigdata-collection-labs-112411160433/blob/main/lab04/实验报告-Scrapy版.md)
+- 学习通应提交的原仓库链接：<https://github.com/leojacky66/bigdata-collection-labs-112411160433>

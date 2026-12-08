@@ -141,3 +141,7 @@ python -m scrapy crawl tangshi -O data/tangshi_mysql.json -s FEED_EXPORT_FIELDS=
 应提交工程、Notebook、CSV、两份JSON、必要日志、报告和 `images/` 证据；`.env.example` 中只保留占位密码。不要提交实际 `.env`、虚拟环境、缓存、课程数据库数据目录、无关项目或教师完整答案。
 
 目前GitHub与学习通的提交状态以报告末尾自查为准。上传原仓库后，学习通需提交原仓库链接，不能把本地文件已完成等同于平台已提交。
+
+## 本轮交付状态
+
+实验代码、10条列表数据、两份完整JSON、四阶段日志、核对Notebook及10张真实截图已上传[原作业仓库的lab04目录](https://github.com/leojacky66/bigdata-collection-labs-112411160433/tree/main/lab04)。本轮MySQL从0条增加到10条，与本轮JSON逐字段一致。学习通平台尚未提交，请在相应作业处填写原仓库链接。
